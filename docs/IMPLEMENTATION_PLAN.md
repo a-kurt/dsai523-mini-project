@@ -46,9 +46,14 @@ upstream failures, database persistence. Browser smoke and Docker workflow.
 20 REST CRUD + 20 external REST + 20 external cloud DB + 10 documentation.
 Security option: HTTPS + hash-based authentication + user accounts/access management (up to 30).
 Custom invite token is an additional demonstration, not a guaranteed separate bonus.
-Four team members; public GitHub; max 15-minute video; every member appears and presents.
+Three current team members; instructor approval for the exception to the original
+four-member rule remains to be confirmed. Public GitHub; max 15-minute video; every
+member appears and presents. See docs/DEMO.md for the three-presenter outline.
 Video opens with project/group/names/student IDs. Keep student IDs out of public source.
-Deadline per booklet: 7 December 2026, 23:59. User must record and submit the video.
+Updated Moodle deadline reported by the team: 7 December 2026, 17:00. Check the
+current announcement for the timezone and any further changes. The team must
+record and submit the video; supporting slides are planned, with no separate
+report required according to the team's latest update.
 
 ## Work allocation
 Backend agent: Python app, dependency pins, auth, models, API, backend tests.
