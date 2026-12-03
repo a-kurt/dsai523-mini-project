@@ -123,7 +123,7 @@ normal `compose.yaml` or deployment script.
 
 - [API reference](docs/API.md): requests, responses, permissions, and errors.
 - [GCP deployment](docs/GCP.md): services, secrets, database setup, deployment, and costs.
-- [Demo guide and rubric](docs/DEMO.md): evidence to show and a four-person video plan.
+- [Demo guide and rubric](docs/DEMO.md): evidence to show and a three-presenter video plan.
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md): architecture and API decisions.
 
 Deployment scripts are preparation, not evidence of a live deployment. Read
@@ -136,15 +136,18 @@ that course requirement is complete.
 - Atakan Kurt (GitHub: @a-kurt)
 - Ozan Çolak (GitHub: @ozancolak01)
 - Berry (GitHub: @xemeriusss)
-- Fourth team member: to be confirmed
 
-The booklet requires **exactly four members**, a publicly accessible GitHub
-repository, and a video of **at most 15 minutes** in which every member appears
-and explains their contribution. Open the video with the project name, group
-number, full names, and student IDs. Keep IDs out of this public repository.
+The current project team has **three members**, listed above. The original booklet
+specifies four members; instructor approval for this three-person team still
+needs to be confirmed. Use a publicly accessible GitHub repository and a video
+of **at most 15 minutes** in which every member appears and explains their
+contribution. Open the video with the project name, group number, full names, and student IDs. Keep IDs out of this public repository.
 Submit only the repository and video links on Moodle by **7 December 2026,
-23:59**, as written in the booklet. YouTube satisfies both documents' platform
-instructions. Confirm the deadline's timezone with the course.
+17:00**, following the updated Moodle deadline reported by the team. This replaces
+the time in the original booklet; check the current Moodle announcement for the
+course timezone and any further changes. YouTube satisfies both documents' platform
+instructions. The team reports that no separate report is required; prepare slides
+to support the recorded live demonstration.
 
 The detailed rubric gives 20 points for REST CRUD, 20 for an external REST API,
 20 for a cloud database, 10 for documentation, and up to 30 for a bonus option.

@@ -47,7 +47,8 @@ Update API/setup/demo docs when behavior changes. Use simple English in UI and d
 
 ## Course delivery
 
-Keep the scope small enough for four students to explain. The 15-minute maximum
-video must include a live demonstration and every member's own contribution.
+Keep the scope small enough for the three-person team to explain. Instructor
+approval for the exception to the booklet's four-member rule is not yet confirmed.
+The 15-minute maximum video must include a live demonstration and every member's own contribution.
 IDs belong in the private presentation, not the public repository. Any bonus
 outside the documented options requires instructor preapproval.

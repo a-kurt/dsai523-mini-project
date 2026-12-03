@@ -83,12 +83,24 @@ subject. Existing tasks can retain their older runtime state; new tasks should
 use the latest published environment. The live deployment and validation above
 ran in the authenticated Google Cloud Shell. Do not paste credentials into chat.
 
+## Delivery documentation check (3 December 2026)
+
+- `main` already contains the full `feat/movie-court` branch through merged PR #1
+  (`7ba526b`); their tracked file contents matched when checked.
+- Updated delivery documentation for the three-person team and the team-reported
+  17:00 Moodle deadline. Instructor approval of team size remains unconfirmed.
+- Updated the 14-minute video outline to three presenters. At least four app
+  accounts are still needed to demonstrate the distinct courtroom roles.
+- Documentation-only edits; no application code or deployment was changed.
+
 ## Course submission remains a team task
 
-Confirm the fourth team member. Record the live demonstration with every member
+Confirm instructor approval for the current three-person team (the original
+booklet specifies four). Record the live demonstration with every member
 appearing and explaining their contribution. Keep it within 15 minutes and open
 with the required project/group/names/student IDs. Keep IDs out of public source.
 Publish the source to the public repository and submit accessible repository and
-video links through Moodle. The booklet lists 7 December 2026, 23:59; confirm its
-timezone with the course. The rubric is covered by the implementation plan, but
+video links through Moodle. The updated Moodle deadline reported by the team is
+7 December 2026, 17:00; check the current announcement for its timezone and any
+further changes. The rubric is covered by the implementation plan, but
 the actual presentation and the team's course submission remain necessary for assessment.

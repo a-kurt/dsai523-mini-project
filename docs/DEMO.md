@@ -6,8 +6,10 @@ IDs in public source, or private contact information.
 
 ## Live demonstration
 
-Prepare at least four accounts in separate browser profiles: judge, prosecutor,
-defender, and juror. A fifth account is useful to show blocked outsider access.
+Prepare at least four application accounts in separate browser profiles: judge,
+prosecutor, defender, and juror. These are application roles, not team members;
+the three presenters can switch between the prepared profiles. A fifth account
+is useful to show blocked outsider access.
 Use a real deployed GCP service and a real TMDB token for the final recording.
 Automated tests use mocks and do not replace the external REST demonstration.
 
@@ -60,25 +62,29 @@ practice; it does not by itself prove per-user database row policies.
 | Time | Presenter | Content |
 | --- | --- | --- |
 | 0:00–0:45 | All | Project name, group number, names and student IDs; what Movie Court does |
-| 0:45–3:15 | Member 1 | User flow, TMDB integration, real search and case creation |
-| 3:15–5:45 | Member 2 | REST CRUD, role permissions, request/status examples |
-| 5:45–9:00 | Member 3 | Docker, GCP architecture, Cloud SQL persistence |
-| 9:00–13:30 | Member 4 | HTTPS, password hashes, custom invite tokens, voting and negative checks |
-| 13:30–14:00 | All | Verdict reveal and limitations |
+| 0:45–4:30 | Presenter 1: Application & External API | Purpose, user interface, TMDB integration, real movie search, case creation and editing |
+| 4:30–8:45 | Presenter 2: Backend & Security | Flask REST API, CRUD, HTTP status codes, password hashing, user roles, invitation tokens, voting and verdict demo |
+| 8:45–13:30 | Presenter 3: Cloud Architecture & Deployment | Docker, Cloud Run, Cloud SQL, Secret Manager, Artifact Registry, deployment, data persistence and actual test results |
+| 13:30–14:00 | All | Results and limitations |
 
 These are presentation roles, not a claim about who wrote which code. Every
 member must appear, explain their actual contribution, and understand it.
 Use your real full names and IDs only in the required presentation materials.
-The booklet allows at most 15 minutes in total.
+The booklet allows at most 15 minutes in total. Assign the three presenter slots
+to actual contributions before recording; the outline does not assign authorship.
+Use supporting slides for the video; the team reports that no separate written
+report is required. Keep the live demo visible rather than replacing it with slides.
 
 ## Before submitting
 
-- Confirm the team has exactly four members and the correct group number.
+- Confirm instructor approval for the current three-person team, since the
+  original booklet specifies four members. Confirm the group number.
 - Review all code and understand the architecture; do not present unverified claims.
 - Confirm the GitHub repository is public and has no credentials or student IDs.
 - Fill in actual results and remaining limitations in VALIDATION.md.
 - Record a live demonstration with every member appearing and speaking.
 - Upload to YouTube; it satisfies both documents' platform wording.
 - Test the repository/video links from an account without special access.
-- Submit only those links on Moodle by **7 December 2026, 23:59**, per the booklet.
-  Confirm the course timezone and any later instructor announcements.
+- Submit only those links on Moodle by **7 December 2026, 17:00**, following the
+  updated Moodle deadline reported by the team. Check the current announcement
+  for its timezone and any further changes; this replaces the original booklet time.
